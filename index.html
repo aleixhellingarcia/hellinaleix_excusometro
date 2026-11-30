@@ -25,6 +25,7 @@
         <a href="#que-hacemos">La máquina</a>
         <a href="#archivo">Casos detectados</a>
         <a href="#protocolo">Cómo funciona</a>
+        <a href="#formulario">Pasar polígrafo</a>
         <a href="#estado">Sensores</a>
     </nav>
 
@@ -92,6 +93,63 @@
                 <li>Esperar a que las agujas analicen la gráfica de nerviosismo en directo.</li>
                 <li>Recibir el diagnóstico oficial: Verdad, Duda razonable o Alerta Roja.</li>
             </ol>
+        </section>
+
+        <section id="formulario">
+            <h2>Someter una excusa al polígrafo</h2>
+            <p>Rellena los datos antes de conectar los sensores de pulso y sudoración:</p>
+
+            <form class="form-poligrafo" action="Paginas/Confirmacion.html" method="get">
+                <div class="campo-form">
+                    <label for="nombre">Nombre o alias del sospechoso *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Alumno anónimo" minlength="3" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="correo">Correo electrónico del instituto *</label>
+                    <input type="email" id="correo" name="correo" placeholder="alumno@centro.es" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="pulsaciones">Pulsaciones estimadas al ver al profesor (BPM) *</label>
+                    <input type="number" id="pulsaciones" name="pulsaciones" min="50" max="220" placeholder="Ej. 135" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="categoria">Categoría de la excusa *</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">-- Selecciona un fallo técnico --</option>
+                        <option value="wifi">Se cayó el Wi-Fi a las 23:59</option>
+                        <option value="archivo">El archivo se corrompió (0 KB)</option>
+                        <option value="compila">En mi casa sí funcionaba</option>
+                        <option value="moodle">Le di a enviar pero Moodle no guardó</option>
+                    </select>
+                </div>
+
+                <div class="campo-form">
+                    <p class="titulo-grupo">¿Es la primera vez que usas esta excusa este trimestre? *</p>
+                    <label class="opcion-linea">
+                        <input type="radio" name="reincidente" value="primera_vez" required> No, es totalmente nueva
+                    </label>
+                    <label class="opcion-linea">
+                        <input type="radio" name="reincidente" value="reincidente"> Sí, ya la usé en otra asignatura
+                    </label>
+                </div>
+
+                <div class="campo-form">
+                    <label for="relato">Explica tu versión de los hechos *</label>
+                    <textarea id="relato" name="relato" rows="4" minlength="15" placeholder="Describe qué ocurrió exactamente..." required></textarea>
+                </div>
+
+                <div class="campo-form">
+                    <label class="opcion-linea">
+                        <input type="checkbox" name="acepto_poligrafo" value="si" required>
+                        Acepto que el Polígrafo Académico 3000 analice mis pulsaciones y publique el veredicto.
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-enviar">Analizar excusa en el polígrafo</button>
+            </form>
         </section>
 
         <section id="estado">

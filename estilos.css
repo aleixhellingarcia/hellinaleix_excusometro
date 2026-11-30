@@ -43,7 +43,7 @@ nav a {
 }
 
 nav a:hover {
-    color: #ff2a85;
+    text-decoration: underline;
 }
 
 main {
@@ -75,12 +75,12 @@ p {
     background-color: #f8fafc;
     padding: 20px;
     margin-bottom: 16px;
-    border-left: 5px solid #ff2a85;
+    border: 1px solid #e2e8f0;
     border-radius: 8px;
 }
 
 .excusa h3 {
-    color: #ff2a85;
+    color: #0f172a;
     margin-top: 0;
 }
 
@@ -118,13 +118,13 @@ footer p {
 }
 
 main a {
-    color: #ff2a85;
+    color: #0f172a;
     font-weight: 700;
-    text-decoration: none;
+    text-decoration: underline;
 }
 
 main a:hover {
-    text-decoration: underline;
+    color: #475569;
 }
 
 .volver {
@@ -153,7 +153,7 @@ footer a:hover {
     background-color: #e2e8f0;
     padding: 1em;
     margin: 1.5em 0;
-    border: 0.15em solid #0f172a;
+    border: 1px solid #cbd5e1;
     border-radius: 8px;
 }
 
@@ -177,9 +177,9 @@ footer a:hover {
 .dato-estado {
     background-color: #ffffff;
     color: #0f172a;
-    padding: 1em;
+    padding: 1.2em;
     margin-bottom: 0.75em;
-    border: 0.15em solid #00f5d4;
+    border: none;
     border-radius: 8px;
     flex: 1;
     box-sizing: border-box;
@@ -189,21 +189,20 @@ footer a:hover {
     font-weight: 700;
     display: block;
     font-size: 0.85em;
+    color: #475569;
     margin-bottom: 0.3em;
 }
 
 .valor {
-    color: #ffffff;
-    font-weight: 700;
-    display: inline-block;
-    background-color: #ff2a85;
-    padding: 0.3em 0.7em;
-    border-radius: 6px;
+    color: #0f172a;
+    font-weight: 800;
+    font-size: 1.25rem;
+    display: block;
 }
 
 .nivel-credibilidad {
     display: inline-block;
-    background-color: #ff2a85;
+    background-color: #0f172a;
     color: #ffffff;
     padding: 0.3em 0.6em;
     margin-left: 0.3em;
@@ -224,10 +223,10 @@ footer a:hover {
     position: absolute;
     top: 1em;
     right: 1em;
-    background-color: #ff2a85;
+    background-color: #0f172a;
     color: #ffffff;
     padding: 0.4em 0.7em;
-    border: 0.15em solid #ffffff;
+    border: none;
     border-radius: 6px;
     font-weight: 700;
 }
@@ -239,7 +238,7 @@ footer a:hover {
     background-color: #0f172a;
     color: #00f5d4;
     padding: 0.6em 1em;
-    border: 0.15em solid #00f5d4;
+    border: none;
     border-radius: 8px;
     font-weight: 700;
 }
@@ -249,10 +248,118 @@ footer a:hover {
     float: left;
     margin-right: 1em;
     margin-bottom: 0.5em;
-    border: 0.15em solid #0f172a;
+    border: 1px solid #cbd5e1;
     border-radius: 8px;
 }
 
 .error {
     overflow: auto;
+}
+
+/* Estilos del formulario */
+.form-poligrafo {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-form label,
+.titulo-grupo {
+    font-weight: 700;
+    margin: 0;
+}
+
+.campo-form input[type="text"],
+.campo-form input[type="email"],
+.campo-form input[type="number"],
+.campo-form select,
+.campo-form textarea {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    outline: none;
+    border-color: #0f172a;
+    background-color: #ffffff;
+}
+
+.opcion-linea {
+    font-weight: 400;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.btn-enviar {
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 800;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.btn-enviar:hover {
+    background-color: #00f5d4;
+    color: #0f172a;
+}
+
+/* Diseño responsive para móviles y tablets */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px 10px;
+    }
+
+    main {
+        padding: 20px 16px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    .panel-estado {
+        flex-direction: column;
+    }
+
+    .grid-evidencias {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-caso {
+        float: none;
+        width: 100%;
+        max-width: 16em;
+        margin-bottom: 1em;
+    }
+
+    .sello-clasificado {
+        position: static;
+        display: inline-block;
+        margin-bottom: 10px;
+    }
 }
